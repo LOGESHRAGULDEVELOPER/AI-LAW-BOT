@@ -1,0 +1,21 @@
+# Root ignores
+node_modules/
+**/node_modules/
+
+# Env
+.env
+backend/.env
+frontend/.env
+
+# Builds
+/dist/
+/build/
+frontend/dist
+backend/dist
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
